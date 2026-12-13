@@ -1,16 +1,20 @@
 # DPE: Distill and Conquer for Local-Rule Extraction in the Hard-Label Setting
 
-Analysis code and measurements for Tables I, VI and IX of *Distill–Probe–Extract: Distill and Conquer for Local-Rule Extraction in the Hard-Label Setting*.
+Offline analysis code and archived measurements for Tables I, VI and IX of the DPE manuscript. The scripts in this repository read CSV summaries. They do not train models, query a classifier or generate new extraction measurements.
 
-## Run
+## Recompute and verify
 
-From the repository root, run these commands with Python 3.8 or later. The scripts use the standard library and read archived measurements from `data/`. They run offline and require no GPU.
+Run from the repository root:
 
 ```sh
-python3 main_experiment.py > table_i.csv
-python3 direction_sources.py > table_vi.csv
-python3 ablation.py > table_ix.csv
+python analysis/verify_results.py
+python analysis/main_results.py > table_i.csv
+python analysis/direction_sources.py > table_vi.csv
+python analysis/ablation_results.py > table_ix.csv
+python -m unittest discover -s tests -p test_analysis.py -v
 ```
+
+The above commands require only the Python standard library. To generate the optional plots, install Matplotlib and run `python analysis/plot_results.py --output-dir outputs/figures`. See [the archived data guide](data/README.md) for the file schema and units. The original root-level scripts and their original CSV paths remain available for older links.
 
 ## Main experiment · Table I
 
