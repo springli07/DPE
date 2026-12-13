@@ -1,0 +1,2 @@
+# Three local supervision treatments share teacher, data, and initialization.
+output: outputs/local_ablation

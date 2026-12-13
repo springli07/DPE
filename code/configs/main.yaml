@@ -1,0 +1,4 @@
+# Local supervised teacher followed by hard-label knowledge distillation.
+# This is not a rerun of the paper's budgeted rule-acquisition experiment.
+output: outputs/local_experiment
+mode: hard

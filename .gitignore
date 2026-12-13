@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.pytest_cache/
-outputs/
-data/downloads/
-*.pt
-*.pth
-*.npz
-*.egg-info/
